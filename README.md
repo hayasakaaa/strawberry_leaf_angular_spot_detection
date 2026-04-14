@@ -1,0 +1,2 @@
+# strawberry_leaf_angular_spot_detection
+acads purpose leaf detection
